@@ -5,6 +5,18 @@ export const metadata: Metadata = {
   title: "betterer — software you want to live with",
   description:
     "Building apps that help. Then making them better. Useful apps, built without fuss.",
+  manifest: "/site.webmanifest",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "32x32" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: "/apple-icon.png",
+  },
+};
+
+export const viewport = {
+  themeColor: "#3D5A45",
 };
 
 export default function RootLayout({

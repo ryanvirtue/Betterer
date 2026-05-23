@@ -1,0 +1,11 @@
+{
+  "name": "betterer",
+  "short_name": "betterer",
+  "icons": [
+    { "src": "/favicon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "/favicon-512.png", "type": "image/png", "sizes": "512x512" }
+  ],
+  "theme_color": "#3D5A45",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}
