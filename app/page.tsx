@@ -602,7 +602,7 @@ export default function Home() {
               >
                 <a
                   className="pace-link"
-                  href="#"
+                  href="http://yourpace.nz"
                   style={{
                     display: "inline-flex",
                     alignItems: "center",
